@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Instagram Tracker">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Instagram Follower Tracker","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","inLanguage":"en","description":"Herramienta gratuita para comparar archivos de followers and seguidos de Instagram localmente en el navegador.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
 <link rel="canonical" href="https://anaaa080.github.io/instagram-follower-tracker/en/"><link rel="alternate" hreflang="es" href="https://anaaa080.github.io/instagram-follower-tracker/"><link rel="alternate" hreflang="en" href="https://anaaa080.github.io/instagram-follower-tracker/en/"><link rel="alternate" hreflang="x-default" href="https://anaaa080.github.io/instagram-follower-tracker/"><meta property="og:locale" content="en_US"></head><body>
@@ -60,7 +60,7 @@
 <details><summary>Are the results real-time?</summary><p>No. Results reflect the files you downloaded from Instagram and may become outdated as your account changes.</p></details>
 <details><summary>Does the tool automatically unfollow accounts?</summary><p>No. It only compares and organizes results. You must take any action on Instagram manually.</p></details>
 <p class="muted">Instagram Follower Tracker is an independent tool and is not affiliated with or endorsed by Instagram or Meta.</p></section>
-<footer class="site-footer"><a href="guia.html">User guide</a> · <a href="privacy.html">Privacy policy</a> · <a href="acerca.html">Acerca de</a><p class="muted">Independent tool. Instagram is a trademark of its respective owners.</p></footer>
+<footer class="site-footer"><a href="guide.html">User guide</a> · <a href="privacy.html">Privacy policy</a> · <a href="about.html">About</a><p class="muted">Independent tool. Instagram is a trademark of its respective owners.</p></footer>
 </main>
 <script>
 const defaultUsers=[];
@@ -96,6 +96,6 @@ document.getElementById('updateFiles').addEventListener('click',async()=>{const 
 search.addEventListener('input',render);sort.addEventListener('change',render);document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));render()}));render();
 
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(err => console.warn('Could not register offline mode:', err)));
+  window.addEventListener('load', () => navigator.serviceWorker.register('../sw.js').catch(err => console.warn('Could not register offline mode:', err)));
 }
 </script></body></html>
