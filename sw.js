@@ -1,10 +1,15 @@
-const CACHE_NAME = 'instagram-follower-tracker-v2';
+const CACHE_NAME = 'instagram-follower-tracker-v3';
 const APP_SHELL = [
   './',
   './index.html',
   './guia.html',
   './privacidad.html',
   './acerca.html',
+  './en/',
+  './en/index.html',
+  './en/guide.html',
+  './en/about.html',
+  './en/privacy.html',
   './site.css',
   './manifest.webmanifest',
   './icons/icon-192.png',
