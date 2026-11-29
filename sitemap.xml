@@ -1,7 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://anaaa080.github.io/instagram-follower-tracker/</loc></url>
-  <url><loc>https://anaaa080.github.io/instagram-follower-tracker/guia.html</loc></url>
-  <url><loc>https://anaaa080.github.io/instagram-follower-tracker/privacidad.html</loc></url>
-  <url><loc>https://anaaa080.github.io/instagram-follower-tracker/acerca.html</loc></url> 
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://anaaa080.github.io/instagram-follower-tracker/</loc><xhtml:link rel="alternate" hreflang="es" href="https://anaaa080.github.io/instagram-follower-tracker/"/><xhtml:link rel="alternate" hreflang="en" href="https://anaaa080.github.io/instagram-follower-tracker/en/"/></url>
+  <url><loc>https://anaaa080.github.io/instagram-follower-tracker/guia.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://anaaa080.github.io/instagram-follower-tracker/guia.html"/><xhtml:link rel="alternate" hreflang="en" href="https://anaaa080.github.io/instagram-follower-tracker/en/guide.html"/></url>
+  <url><loc>https://anaaa080.github.io/instagram-follower-tracker/acerca.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://anaaa080.github.io/instagram-follower-tracker/acerca.html"/><xhtml:link rel="alternate" hreflang="en" href="https://anaaa080.github.io/instagram-follower-tracker/en/about.html"/></url>
+  <url><loc>https://anaaa080.github.io/instagram-follower-tracker/privacidad.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://anaaa080.github.io/instagram-follower-tracker/privacidad.html"/><xhtml:link rel="alternate" hreflang="en" href="https://anaaa080.github.io/instagram-follower-tracker/en/privacy.html"/></url>
+  <url><loc>https://anaaa080.github.io/instagram-follower-tracker/en/</loc><xhtml:link rel="alternate" hreflang="es" href="https://anaaa080.github.io/instagram-follower-tracker/"/><xhtml:link rel="alternate" hreflang="en" href="https://anaaa080.github.io/instagram-follower-tracker/en/"/></url>
+  <url><loc>https://anaaa080.github.io/instagram-follower-tracker/en/guide.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://anaaa080.github.io/instagram-follower-tracker/guia.html"/><xhtml:link rel="alternate" hreflang="en" href="https://anaaa080.github.io/instagram-follower-tracker/en/guide.html"/></url>
+  <url><loc>https://anaaa080.github.io/instagram-follower-tracker/en/about.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://anaaa080.github.io/instagram-follower-tracker/acerca.html"/><xhtml:link rel="alternate" hreflang="en" href="https://anaaa080.github.io/instagram-follower-tracker/en/about.html"/></url>
+  <url><loc>https://anaaa080.github.io/instagram-follower-tracker/en/privacy.html</loc><xhtml:link rel="alternate" hreflang="es" href="https://anaaa080.github.io/instagram-follower-tracker/privacidad.html"/><xhtml:link rel="alternate" hreflang="en" href="https://anaaa080.github.io/instagram-follower-tracker/en/privacy.html"/></url>
 </urlset>
